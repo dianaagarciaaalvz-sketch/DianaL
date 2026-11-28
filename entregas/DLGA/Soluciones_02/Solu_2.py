@@ -9,7 +9,7 @@ salario = horas * quin * pago
 comp = salario * com
 des_imss = salario * imss
 des_ispt = salario * ispt
-neto = salario - comp - des_imss - des_ispt
+neto = salario + comp - des_imss - des_ispt
 
 print("El salario bruto es", salario)
 print("La compensación es", comp)

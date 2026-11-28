@@ -17,6 +17,3 @@ elif num4 > num1 and num4 > num2 and num4 > num3 and num4 > num5:
 
 else :
     print("El numero 5 es el mayor")
-
-
-
